@@ -1,0 +1,11 @@
+lerobot-train \
+  --dataset.repo_id=pick_banana \
+  --dataset.root=/home/ubuntu/.cache/huggingface/lerobot/pick_banana_hf_strict_lerobot_action \
+  --policy.type=diffusion \
+  --output_dir=./outputs/banana_$(date +%Y%m%d_%H%M%S)_dp \
+  --batch_size=64 \
+  --steps=80000 \
+  --job_name=banana_$(date +%Y%m%d_%H%M%S)_dp \
+  --policy.device=cuda \
+  --policy.push_to_hub=false \
+  --wandb.enable=true
